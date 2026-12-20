@@ -1,6 +1,6 @@
 # Vo Quoc Nhat
 
-**Phone:** (+84) 823301979
+**Phone/WhatsApp:** (+84) 823301979
 **Email:** qnhat0312@gmail.com
 **LinkedIn:** [linkedin.com/in/qnhat0312](https://www.linkedin.com/in/quocnhat0312/)
 **GitHub:** [github.com/XiG03](https://github.com/XiG03)
@@ -21,6 +21,10 @@
 - **Methodologies:** Agile/Scrum
 
 ## Experiences
+
+### Forward Deployed Engineer *(Sept 2026 - Now)*
+**Quang Ngai Agricultural Products and Foodstuff JSC**
+- 
 
 ### Backend Developer Intern *(Jan 2026 - July 2026)*
 
