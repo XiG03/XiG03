@@ -1,20 +1,22 @@
 :root {
     --theme-color: #007ea5;
     --main-color: #000000;
-    --global-font-size: 9pt;
-    --header-font-family: 'Georgia', 'Times New Roman', 'sans-serif';
-    --global-font-family: 'Times New Roman', 'Hiragino Sans GB', 'Microsoft YaHei', 'sans-serif';
-    --underline-color: #eee;
-    --page-margin: 9mm;
+    --text-color: #222;
+    --muted-color: #555;
+    --global-font-size: 10pt;
+    --header-font-family: Georgia, 'Times New Roman', serif;
+    --global-font-family: 'Times New Roman', Times, serif;
+    --underline-color: #cfcfcf;
+    --page-margin: 11mm;
 }
 
 html, body {
-    margin:0;
-    padding:0;
-    font-size: var(--global-font-size)!important;
-    color: #333;
+    margin: 0;
+    padding: 0;
+    font-size: var(--global-font-size) !important;
+    color: var(--text-color);
     font-weight: 400;
-    font-family: var(--global-font-family)!important;
+    font-family: var(--global-font-family) !important;
     background-color: white;
 }
 
@@ -23,8 +25,7 @@ body {
 }
 
 @media print {
-    @page
-    {
+    @page {
         size: A4;
         margin: var(--page-margin);
     }
@@ -34,28 +35,44 @@ body {
     }
 }
 
-a{
+/* Links */
+a {
     text-decoration: none;
     color: var(--main-color);
 }
-p a{
+p a {
     text-decoration: underline;
     text-decoration-color: var(--underline-color);
 }
-b, strong {font-weight: 700}
-p, blockquote {margin: 0;}
 
+b, strong { font-weight: 700; }
+p, blockquote { margin: 0; }
+
+/* Name + contact */
 h1 {
     font-size: 20pt;
     font-weight: 600;
     text-align: center;
-    margin: 0 0 7pt!important;
+    margin: 0 0 6pt !important;
 }
 
+h1 + p,
+h1 + p strong,
+h1 + p a {
+    font-size: var(--global-font-size);
+    color: var(--muted-color);
+}
+
+h1 + p {
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Headings */
 h1, h2, h3, h4, h5 {
     font-family: var(--header-font-family);
     border: none;
-    line-height: 1.2;
+    line-height: 1.3;
     margin: 9pt 0 1pt;
 }
 
@@ -63,62 +80,78 @@ h1, h2, h3, h4, h5, h2 a, h3 a, h3 strong, h3 b {
     color: var(--theme-color);
 }
 
-h1 + p,
-h1 + p strong,
-h1 + p a {
-    font-size: var(--global-font-size);
-    color: #666;
-}
-
-h1 + p {
-    text-align: center;
-    line-height: 1;
-}
-
 h2 {
-    font-size: 13pt;
+    font-size: 12.5pt;
     font-weight: 600;
     border-bottom: 1px solid var(--underline-color);
-    margin: 17pt 0 1pt!important;
+    padding-bottom: 1pt;
+    margin: 14pt 0 4pt !important;
 }
 
 h3, h4, h5, h6 {
     font-size: var(--global-font-size);
-    font-weight: 600;
+    font-weight: 700;
+    page-break-after: avoid;
+    break-after: avoid;
 }
 
-em {
-    float: right;
-    font-weight: 200;
+/* Dates in a heading: shown on the right, but kept AFTER the title
+   in the PDF text, so ATS reads "Title ... (date)" on one line.
+   (The old float: right pushed every date to the top of the page.) */
+h3, h4, h5 {
+    position: relative;
+    padding-right: 34mm;
+}
+
+h3 em, h4 em, h5 em {
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-weight: 400;
     font-style: normal;
+    color: var(--muted-color);
+    white-space: nowrap;
+}
+
+/* Any other italic text stays as normal italic, in place */
+em {
+    font-style: italic;
 }
 
 h3 + blockquote p {
     font-weight: bold;
 }
 
+/* Body text */
 p, ul li, ol li {
-    line-height: 1.75;
+    line-height: 1.5;
 }
 
-/* List */
-ul,
-ol,
+/* Lists: one column (two columns break reading order for ATS) */
+ul, ol {
+    padding-left: 1.1rem;
+    margin-top: 0.2rem;
+    margin-bottom: 0.2rem;
+    columns: 1;
+}
+
 ul > li,
 ol > li {
-  	margin-top: 0.25rem;
-    margin-left: 0;
-    padding-left: 0;
+    margin: 0.1rem 0 0;
+    padding-left: 0.15rem;
 }
 
-ul, ol {
-    padding-left: 1rem;
-    margin-top: 0.25rem;
-    margin-bottom: 0.25rem;
+/* Keep a job/project heading together with its first lines */
+li {
+    break-inside: avoid;
+    page-break-inside: avoid;
 }
 
-ul {
-    columns: 2;
-    -webkit-columns: 2;
-    -moz-columns: 2;
+/* Resumis visual styles:start */
+:root {
+  --global-font-size: 9pt;
+  --line-height: 1.75;
 }
+html, body { font-size: var(--global-font-size) !important; }
+p, ul li, ol li { line-height: var(--line-height) !important; }
+/* Resumis visual styles:end */
