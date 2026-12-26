@@ -1,6 +1,6 @@
 # Vo Quoc Nhat
  
-**Junior .NET Software Engineer**
+**Junior Software Engineer (.NET)**
  
 **Phone/WhatsApp:** (+84) 823301979
 **Email:** qnhat0312@gmail.com
@@ -22,6 +22,20 @@
 - **Testing & Monitoring:** Unit Testing, Automation Testing, API Testing, Postman, Logging, Monitoring
 - **Frontend:** ReactJS, Next.js, Razor Pages
 - **Tools & Methodologies:** Git, Agile/Scrum, AI Coding Agent (Claude Code)
+
+
+
+## Work Experience
+
+### [APFCO](https://apfco.com.vn/) - Software Engineer (.NET) *(Sept 2026 - Present)*
+
+#### APFCO HRM *(Oct 2026 - Present)*
+**Tech:** .NET 10, Next.js, EF Core, ADO.NET, PostgreSQL, Stored Procedures, SAP Business One (SAP B1), Linux, Docker, Cloudflare Tunnel
+**Scope:** HR and payroll management system for APFCO's headquarter and more 20 factories across VietNam, Cambodia and Laos, planned for rollout in Q2 2027 together with the company's new salary policy; planned across 5 sprints and currently in 
+
+
+
+### [Salink Vietnam](https://salinkvietnam.com/) - Backend Developer Intern (.NET) *Jan 2026 - Jul 2026)*
  
 ## Experience
  
