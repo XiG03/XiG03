@@ -14,7 +14,7 @@
  
 ## Skills
  
-- **Programming Languages:** C#, SQL, JavaScript
+- **Programming Languages:** C#, JavaScript, Python, SQL.
 - **Backend:** .NET 8, .NET 10, .NET Framework, ASP.NET Core (Web API, MVC), Entity Framework Core (EF Core), ADO.NET, LINQ, ASP.NET Core Identity, JWT
 - **Databases:** SQL Server, PostgreSQL, Stored Procedures, Indexing, Query Optimization, Transactions
 - **Architecture & Design:** RESTful API, Clean Architecture, Modular Monolith, Design Patterns, API Versioning, Role-Based Access Control (RBAC)
